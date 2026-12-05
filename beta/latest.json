@@ -1,15 +1,15 @@
 {
-  "version": "0.1.12",
-  "notes": "\n### Now does\n- **desk:** f5, f6 and f7 hold an order with what is wrong so the desk goes on, and f2 opens an order from the list (#57)\n\n### Housekeeping\n- **deps:** the dependency audit passes over the sqlite advisory, which needs a database someone else could write (#58)",
-  "pub_date": "2026-11-12T13:49:08Z",
+  "version": "0.1.13",
+  "notes": "\n### Now does\n- **queue:** pick shows what is left of a batch, and a new batch is refused while a batch has an order left (#64)\n\n### Fixed\n- **deps:** the database runs on sqlite 3.54.1 through rusqlite 0.42, past the page-cache advisory, so the audit keeps no entry for it (#61)\n- **deps:** the dependency audit passes again, on cookie 0.18.3, url 2.5.9 and pin-project-lite 0.2.19, with an entry for chrono, which the barcode reader needs (#63)\n\n### Housekeeping\n- each crate's tests build as one test program, so a change relinks and first-launches 25 programs instead of 114 (#62)",
+  "pub_date": "2026-12-05T11:23:25Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzUyYzhmaFdOVFV5K29SbExORkIrU0dkTlVOQ3ZOK0J4WjVJeitqVmFPdXFZSTEzWURtTWExTklyeVRTMWV2OTVRc2h0VDdQQU5ld0xDS3A2eFN5SE10VTZLMmJ3RHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDkxMjg2CWZpbGU6U2hpcERlc2tfMC4xLjEyX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjEyCnNkZmVtSWFIa0pNejlON1gwdzZUY3pVQTlxOEZUUktNS0NhZkQ2c0Q3MU8rdnNOY1JtU0owMWhuYnNnaFJpemFjYy83TitkZ0pmQThDdTIvOGNvOEF3PT0K",
-      "url": "https://github.com/DuckDiveLab/tembry-shipdesk-releases/releases/download/v0.1.12/ShipDesk_0.1.12_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzUyYzhmaFdOVFZheTRYMG8zUDFsZng3VFlsU2QzNFNnSmlnTGZUTmo3WVZKdnk0VXpSRXRqajBWbnU4M1drRENJWlRWaE53UnlYUUUrSVN2VzluN3pQdFU4elo0R1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY5NzI4CWZpbGU6U2hpcERlc2tfMC4xLjEzX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjEzCkR3Rmx4VmN4aHJ3MjBibHVucWVicHovdU5qUkU0UnlidlVMdHkveURXSlFRK0ZLdFlqSXlpbUFMN2ZNbkJvcmRuUFg5K0pNYS9SWENBZlVrTzZKRUJnPT0K",
+      "url": "https://github.com/DuckDiveLab/tembry-shipdesk-releases/releases/download/v0.1.13/ShipDesk_0.1.13_amd64.AppImage"
     },
     "linux-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzUyYzhmaFdOVFhvQ1l2ak0vZVpoc2NYSTdsQVFjNEZVdlNibnFoUkxxazFNMDNyZmQrMTlaWDIxbkhuTUlsMHJ3Uk9VMGt4dXUvd1dMR1NhampDL2pTN2tzTTN5OVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0NDkxMjY5CWZpbGU6U2hpcERlc2tfMC4xLjEyX2FhcmNoNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTIKdGFJNThKaGZCSi9EOWRVUG9raGUzM1U3cFUxZU01bWJMWHJIQ1FtNTF3bWd1c2RKZXhnRkxEZkd4b2Q3cDRBVkxyV05IekJTdnFQMWpQN0xMTHlqREE9PQo=",
-      "url": "https://github.com/DuckDiveLab/tembry-shipdesk-releases/releases/download/v0.1.12/ShipDesk_0.1.12_aarch64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRzUyYzhmaFdOVGRNNGdsR3JXNVpYM29FZVdaUkhYSklxRWZBQWJ3bXhjWmNJMWdtM0hJcFhMSU4zM0tYc2ZyK0treFl5VTNDWFRQM2lyMytLNEFweTMyR3gxaVY3ZHdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY5NDc4CWZpbGU6U2hpcERlc2tfMC4xLjEzX2FhcmNoNjQuQXBwSW1hZ2UJdmVyc2lvbjowLjEuMTMKMWlRT3Y0c0RCWGUwbGJGUmdNVkpudTNRdjRrSjR5dHlNYkwrdXJ2RkNkcTFOUnllY1U3MEVnV1l6dm9jNDhMQWpFZlR0RnhEUmJHTUJ2UVA2MXM5Q3c9PQo=",
+      "url": "https://github.com/DuckDiveLab/tembry-shipdesk-releases/releases/download/v0.1.13/ShipDesk_0.1.13_aarch64.AppImage"
     }
   }
 }
